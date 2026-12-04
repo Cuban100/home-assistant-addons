@@ -1,3 +1,7 @@
+## 1.0.27
+
+ - Update hydra2 to 9.4.0 (linuxserver/nzbhydra2:v9.4.0-ls119)
+
 ## 1.0.26
 
  - Update hydra2 to 9.4.0 (linuxserver/nzbhydra2:v9.4.0-ls118)
